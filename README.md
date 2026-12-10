@@ -7,7 +7,7 @@ A 2D survival shooter built from scratch in Godot 4 without using any game templ
 * Top-down 2D survival gameplay
 * Automatic radius-based weapon firing system
 * Enemy AI that tracks and chases the player
-* Health and damage system
+* Health and damage systems
 * Animated player and enemy characters
 * Real-time slime kill counter
 * Game Over screen with final score display
