@@ -2,7 +2,7 @@
 
 A 2D survival shooter built from scratch in Godot 4 without using any game templates. Fight endless waves of slimes using automatic radius-based attacks, survive as long as possible, and achieve the highest kill count.
 
-## Features
+## Feature
 
 * Top-down 2D survival gameplay
 * Automatic radius-based weapon firing system
